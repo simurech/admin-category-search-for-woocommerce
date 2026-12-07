@@ -39,7 +39,7 @@
 
 | Komponente | Minimum | Getestet bis |
 |---|---|---|
-| WordPress | 6.6 | 7.1 |
+| WordPress | 6.6 | 7.2 |
 | WooCommerce | 8.0 | 11.3.1 |
 | PHP | 7.4 | 8.5 |
 
