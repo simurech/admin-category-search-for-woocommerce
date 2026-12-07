@@ -2,7 +2,7 @@
 Contributors: simon61
 Tags: woocommerce, categories, brands, admin, search
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 WC requires at least: 8.0
 WC tested up to: 11.3.1
