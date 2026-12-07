@@ -6,7 +6,7 @@ Tested up to: 7.2
 Requires PHP: 7.4
 WC requires at least: 8.0
 WC tested up to: 11.3.1
-Stable tag: 2.1.0
+Stable tag: 2.1.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -82,6 +82,9 @@ No, this plugin is free and does one thing well. There are no paid upgrades or p
 
 == Changelog ==
 
+= 2.1.1 =
+* Changed: Tested with WordPress 7.2.
+
 = 2.1.0 =
 * New: search field in Quick Edit and Bulk Edit on the products list
 * New: support for brands and all other hierarchical product taxonomies, with matching placeholders and messages
@@ -128,6 +131,9 @@ No, this plugin is free and does one thing well. There are no paid upgrades or p
 * Initial release
 
 == Upgrade Notice ==
+
+= 2.1.1 =
+Compatibility with WordPress 7.2 confirmed. No functional changes.
 
 = 2.1.0 =
 Search in Quick Edit, Bulk Edit and for brands, plus a "Show selected only" filter. Minimum requirements lowered to PHP 7.4 and WordPress 6.6.

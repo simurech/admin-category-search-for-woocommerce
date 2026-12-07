@@ -3,7 +3,7 @@
  * Plugin Name: Admin Category Search for WooCommerce
  * Plugin URI: https://pulacha-labs.ch/plugins/admin-category-search/
  * Description: Adds a live search field to the product category and brand checklists in the WooCommerce product editor, Quick Edit and Bulk Edit.
- * Version: 2.1.0
+ * Version: 2.1.1
  * Author: Pulacha Labs
  * Author URI: https://pulacha-labs.ch/
  * License: GPL-2.0-or-later
@@ -22,7 +22,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('WACS_VERSION', '2.1.0');
+define('WACS_VERSION', '2.1.1');
 define('WACS_PLUGIN_FILE', __FILE__);
 define('WACS_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('WACS_PLUGIN_URL', plugin_dir_url(__FILE__));

@@ -2,7 +2,7 @@
 
 **Live-Suche für Produktkategorien und Marken – im Produkt-Editor, in Quick Edit und in Bulk Edit.**
 
-[![Stable Tag](https://img.shields.io/badge/stable-2.1.0-blue.svg)](https://github.com/simurech/admin-category-search-for-woocommerce/releases)
+[![Stable Tag](https://img.shields.io/badge/stable-2.1.1-blue.svg)](https://github.com/simurech/admin-category-search-for-woocommerce/releases)
 [![WordPress](https://img.shields.io/badge/WordPress-6.6%2B-21759b.svg)](https://wordpress.org/)
 [![WooCommerce](https://img.shields.io/badge/WooCommerce-8.0%2B-96588a.svg)](https://woocommerce.com/)
 [![PHP](https://img.shields.io/badge/PHP-7.4%2B-8892be.svg)](https://php.net/)
