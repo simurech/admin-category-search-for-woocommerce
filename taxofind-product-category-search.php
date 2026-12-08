@@ -1,11 +1,11 @@
 <?php
 /**
  * Plugin Name: TaxoFind – Product Category & Taxonomy Search for WooCommerce
- * Plugin URI: https://pulacha-labs.ch/plugins/taxofind/
+ * Plugin URI: https://pulacha-labs.ch/en/plugins/taxofind/
  * Description: Adds a live search field to the product category and brand checklists in the WooCommerce product editor, Quick Edit and Bulk Edit.
  * Version: 2.2.0
  * Author: Pulacha Labs
- * Author URI: https://pulacha-labs.ch/
+ * Author URI: https://pulacha-labs.ch/en/
  * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: taxofind-product-category-search
