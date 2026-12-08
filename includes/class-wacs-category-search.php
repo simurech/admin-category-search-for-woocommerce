@@ -31,7 +31,7 @@ class WACS_Category_Search {
                 'strategy'  => 'defer',
             )
         );
-        wp_set_script_translations(self::HANDLE, 'admin-category-search-for-woocommerce');
+        wp_set_script_translations(self::HANDLE, 'taxofind-product-category-search');
         wp_add_inline_script(
             self::HANDLE,
             'window.wacsCatSearch = ' . wp_json_encode(array('taxonomies' => $this->taxonomy_labels())) . ';',

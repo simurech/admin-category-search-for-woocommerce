@@ -12,10 +12,11 @@
   <circle cx="1400" cy="-40" r="260" fill="#ffffff" opacity="0.05"/>
   <circle cx="80" cy="520" r="220" fill="#ffffff" opacity="0.05"/>
 
-  <text x="96" y="205" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="72" font-weight="700" fill="#ffffff">Admin Category Search</text>
-  <text x="96" y="272" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="400" fill="#dbe9f6">for WooCommerce</text>
-  <text x="96" y="350" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" fill="#ffffff" opacity="0.85">Find any category or brand in seconds —</text>
-  <text x="96" y="388" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" fill="#ffffff" opacity="0.85">in the product editor, Quick Edit and Bulk Edit.</text>
+  <text x="96" y="178" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="84" font-weight="700" fill="#ffffff">TaxoFind</text>
+  <text x="96" y="240" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" font-weight="400" fill="#dbe9f6">Product Category &amp; Taxonomy Search</text>
+  <text x="96" y="288" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" font-weight="400" fill="#dbe9f6">for WooCommerce</text>
+  <text x="96" y="358" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" fill="#ffffff" opacity="0.85">Find any category or brand in seconds —</text>
+  <text x="96" y="396" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" fill="#ffffff" opacity="0.85">in the product editor, Quick Edit and Bulk Edit.</text>
 
   <!-- Mock-Metabox -->
   <g filter="url(#sh)">

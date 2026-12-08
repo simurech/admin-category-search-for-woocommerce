@@ -24,7 +24,7 @@ jobs:
       - name: Version aus Plugin-Header lesen
         id: version
         run: |
-          VERSION=$(grep -m1 '^ \* Version:' admin-category-search-for-woocommerce.php | sed 's/.*Version: *//')
+          VERSION=$(grep -m1 '^ \* Version:' taxofind-product-category-search.php | sed 's/.*Version: *//')
           echo "version=$VERSION" >> $GITHUB_OUTPUT
           echo "tag=v$VERSION" >> $GITHUB_OUTPUT
 
@@ -42,10 +42,10 @@ jobs:
         run: |
           mkdir -p dist
           git archive --format=zip \
-            --prefix=admin-category-search-for-woocommerce/ \
-            -o "dist/admin-category-search-for-woocommerce-${{ steps.version.outputs.version }}.zip" \
+            --prefix=taxofind-product-category-search/ \
+            -o "dist/taxofind-product-category-search-${{ steps.version.outputs.version }}.zip" \
             HEAD -- \
-            admin-category-search-for-woocommerce.php \
+            taxofind-product-category-search.php \
             includes \
             assets \
             readme.txt
@@ -70,7 +70,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release create "${{ steps.version.outputs.tag }}" \
-            "dist/admin-category-search-for-woocommerce-${{ steps.version.outputs.version }}.zip" \
+            "dist/taxofind-product-category-search-${{ steps.version.outputs.version }}.zip" \
             --title "${{ steps.version.outputs.tag }}" \
             --notes-file dist/release-notes.md \
             --latest

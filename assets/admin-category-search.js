@@ -172,15 +172,15 @@ jQuery(function ($) {
         this.activeIdx = -1;
         this.timer = null;
         this.escHandled = false;
-        this.noResultsText = labels.notFound || __('No matches found.', 'admin-category-search-for-woocommerce');
-        this.noSelectedText = __('No items selected.', 'admin-category-search-for-woocommerce');
+        this.noResultsText = labels.notFound || __('No matches found.', 'taxofind-product-category-search');
+        this.noSelectedText = __('No items selected.', 'taxofind-product-category-search');
 
         if (!this.root.id) {
             listCounter++;
             this.root.id = 'wacs-list-' + listCounter;
         }
 
-        var searchLabel = labels.search || __('Search', 'admin-category-search-for-woocommerce');
+        var searchLabel = labels.search || __('Search', 'taxofind-product-category-search');
 
         this.$input = $('<input>')
             .attr({
@@ -196,7 +196,7 @@ jQuery(function ($) {
         this.$count = $('<span class="wacs-cat-count"></span>');
         var $selLabel = $('<label class="wacs-cat-selonly-label"></label>')
             .append(this.$selOnly)
-            .append(document.createTextNode(' ' + __('Show selected only', 'admin-category-search-for-woocommerce')));
+            .append(document.createTextNode(' ' + __('Show selected only', 'taxofind-product-category-search')));
 
         this.$tools = $('<div class="wacs-cat-tools"></div>')
             .append(this.$input)
@@ -356,7 +356,7 @@ jQuery(function ($) {
                 speak(emptyText);
             } else if (active) {
                 /* translators: %d: number of matching items */
-                speak(sprintf(_n('%d result found.', '%d results found.', matches, 'admin-category-search-for-woocommerce'), matches));
+                speak(sprintf(_n('%d result found.', '%d results found.', matches, 'taxofind-product-category-search'), matches));
             }
         }
     };
@@ -384,7 +384,7 @@ jQuery(function ($) {
     CatSearch.prototype.updateCount = function () {
         var count = $(this.root).find('input[type="checkbox"]:checked, input[type="radio"]:checked').length;
         /* translators: %d: number of selected items */
-        this.$count.text(sprintf(_n('%d selected', '%d selected', count, 'admin-category-search-for-woocommerce'), count));
+        this.$count.text(sprintf(_n('%d selected', '%d selected', count, 'taxofind-product-category-search'), count));
     };
 
     CatSearch.prototype.reset = function () {

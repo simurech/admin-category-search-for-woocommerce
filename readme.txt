@@ -1,4 +1,4 @@
-=== Admin Category Search for WooCommerce ===
+=== TaxoFind – Product Category & Taxonomy Search for WooCommerce ===
 Contributors: simon61
 Tags: woocommerce, categories, brands, admin, search
 Requires at least: 6.6
@@ -6,7 +6,7 @@ Tested up to: 7.2
 Requires PHP: 7.4
 WC requires at least: 8.0
 WC tested up to: 11.3.1
-Stable tag: 2.1.1
+Stable tag: 2.2.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,7 +14,7 @@ Live search for the product category and brand checklists in the WooCommerce pro
 
 == Description ==
 
-Scrolling through a hundred product categories to find the right checkbox gets old fast. Admin Category Search for WooCommerce adds a live search field to the **product categories metabox** in the WooCommerce product editor — start typing and the list filters in real time. The same search is available for **brands**, in **Quick Edit** and in **Bulk Edit** on the products list.
+Scrolling through a hundred product categories to find the right checkbox gets old fast. TaxoFind adds a live search field to the **product categories metabox** in the WooCommerce product editor — start typing and the list filters in real time. The same search is available for **brands**, in **Quick Edit** and in **Bulk Edit** on the products list.
 
 **Features**
 
@@ -38,7 +38,7 @@ Requires WooCommerce to be active.
 
 == Installation ==
 
-1. Go to **Plugins → Add New** in your WordPress admin and search for "Admin Category Search for WooCommerce".
+1. Go to **Plugins → Add New** in your WordPress admin and search for "TaxoFind".
 2. Install and activate the plugin.
 3. Alternatively, upload the plugin folder to `wp-content/plugins/` and activate it from the Plugins screen.
 
@@ -81,6 +81,9 @@ No, this plugin is free and does one thing well. There are no paid upgrades or p
 3. Brands get their own search field; "Show selected only" hides everything that is not ticked.
 
 == Changelog ==
+
+= 2.2.0 =
+* Changed: renamed the plugin to "TaxoFind – Product Category & Taxonomy Search for WooCommerce" (new slug and text domain: taxofind-product-category-search)
 
 = 2.1.1 =
 * Changed: Tested with WordPress 7.2.
@@ -131,6 +134,9 @@ No, this plugin is free and does one thing well. There are no paid upgrades or p
 * Initial release
 
 == Upgrade Notice ==
+
+= 2.2.0 =
+Plugin renamed to TaxoFind (new folder and text domain). If you installed it from GitHub, deactivate and delete the old "Admin Category Search for WooCommerce" plugin before activating this version.
 
 = 2.1.1 =
 Compatibility with WordPress 7.2 confirmed. No functional changes.

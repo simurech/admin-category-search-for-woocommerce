@@ -23,5 +23,5 @@ jobs:
       - name: Run Plugin Check
         uses: wordpress/plugin-check-action@v1
         with:
-          slug: admin-category-search-for-woocommerce
+          slug: taxofind-product-category-search
           exclude-directories: '.wordpress-org'

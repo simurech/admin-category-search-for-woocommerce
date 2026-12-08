@@ -1,15 +1,15 @@
 <p align="center">
-  <img src=".wordpress-org/banner-1544x500.png" alt="Admin Category Search for WooCommerce" width="100%">
+  <img src=".wordpress-org/banner-1544x500.png" alt="TaxoFind – Product Category &amp; Taxonomy Search for WooCommerce" width="100%">
 </p>
 
-<h1 align="center">Admin Category Search for WooCommerce</h1>
+<h1 align="center">TaxoFind – Product Category &amp; Taxonomy Search for WooCommerce</h1>
 
 <p align="center">
   <strong>Live-Suche für Produktkategorien und Marken – im Produkt-Editor, in Quick Edit und in Bulk Edit.</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/simurech/admin-category-search-for-woocommerce/releases"><img src="https://img.shields.io/badge/stable-2.1.1-blue.svg" alt="Stable Tag"></a>
+  <a href="https://github.com/simurech/taxofind/releases"><img src="https://img.shields.io/badge/stable-2.2.0-blue.svg" alt="Stable Tag"></a>
   <a href="https://wordpress.org/"><img src="https://img.shields.io/badge/WordPress-6.6%2B-21759b.svg" alt="WordPress 6.6+"></a>
   <a href="https://woocommerce.com/"><img src="https://img.shields.io/badge/WooCommerce-8.0%2B-96588a.svg" alt="WooCommerce 8.0+"></a>
   <a href="https://php.net/"><img src="https://img.shields.io/badge/PHP-7.4%2B-8892be.svg" alt="PHP 7.4+"></a>
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/simurech/admin-category-search-for-woocommerce/releases/latest">Download</a> ·
+  <a href="https://github.com/simurech/taxofind/releases/latest">Download</a> ·
   <a href="#installation">Installation</a> ·
   <a href="#verwendung">Verwendung</a> ·
   <a href="https://pulacha-labs.ch/">Pulacha Labs</a>
@@ -28,7 +28,7 @@
 Statt bei vielen Kategorien endlos zu scrollen, tippst du einfach los: Das Suchfeld filtert die Checkbox-Liste in Echtzeit, hebt Treffer hervor und ist vollständig per Tastatur bedienbar.
 
 > [!NOTE]
-> Das Plugin ist bei WordPress.org eingereicht und befindet sich im Review. Bis zur Freigabe gibt es das ZIP unter [Releases](https://github.com/simurech/admin-category-search-for-woocommerce/releases/latest).
+> Das Plugin ist bei WordPress.org eingereicht und befindet sich im Review. Bis zur Freigabe gibt es das ZIP unter [Releases](https://github.com/simurech/taxofind/releases/latest).
 
 ## Screenshots
 
@@ -61,7 +61,7 @@ Statt bei vielen Kategorien endlos zu scrollen, tippst du einfach los: Das Suchf
 | **Schnell** | Suchindex und CSS Custom Highlight API statt DOM-Umbau – auch bei tausenden Kategorien |
 | **Leichtgewichtig** | Rein clientseitig: keine AJAX-Anfragen, keine Datenbankabfragen, keine Einstellungen |
 
-Neu angelegte Kategorien („+ Neue Kategorie hinzufügen“) werden automatisch erfasst. Das Plugin ist übersetzbar (Text Domain `admin-category-search-for-woocommerce`).
+Neu angelegte Kategorien („+ Neue Kategorie hinzufügen“) werden automatisch erfasst. Das Plugin ist übersetzbar (Text Domain `taxofind-product-category-search`).
 
 > [!TIP]
 > `Enter` setzt das Häkchen, ohne das Formular abzusenden oder Quick Edit zu speichern. In Quick Edit schliesst ein zweites `Esc` den Editor wie gewohnt.
@@ -79,7 +79,7 @@ Neu angelegte Kategorien („+ Neue Kategorie hinzufügen“) werden automatisch
 
 ## Installation
 
-1. Das ZIP des aktuellen [Releases](https://github.com/simurech/admin-category-search-for-woocommerce/releases/latest) herunterladen.
+1. Das ZIP des aktuellen [Releases](https://github.com/simurech/taxofind/releases/latest) herunterladen.
 2. Im WordPress-Backend unter **Plugins → Installieren → Plugin hochladen** installieren.
 3. Das Plugin aktivieren – fertig, es gibt nichts einzustellen.
 
@@ -100,8 +100,8 @@ Die Suche ignoriert Gross-/Kleinschreibung sowie Umlaute und Akzente. **„Show 
 <summary><strong>Aufbau des Plugins</strong></summary>
 
 ```
-admin-category-search-for-woocommerce/
-├── admin-category-search-for-woocommerce.php   # Plugin-Header, Konstanten, WooCommerce-Kompatibilität
+taxofind-product-category-search/
+├── taxofind-product-category-search.php       # Plugin-Header, Konstanten, WooCommerce-Kompatibilität
 ├── includes/
 │   └── class-wacs-category-search.php          # Lädt Assets im Produkt-Editor und in der Produktliste
 ├── assets/
