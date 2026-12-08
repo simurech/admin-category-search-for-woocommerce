@@ -5,7 +5,7 @@
 <h1 align="center">TaxoFind – Product Category &amp; Taxonomy Search for WooCommerce</h1>
 
 <p align="center">
-  <strong>Live-Suche für Produktkategorien und Marken – im Produkt-Editor, in Quick Edit und in Bulk Edit.</strong>
+  <strong>Live search for product categories and brands – in the product editor, Quick Edit and Bulk Edit.</strong>
 </p>
 
 <p align="center">
@@ -13,65 +13,67 @@
   <a href="https://wordpress.org/"><img src="https://img.shields.io/badge/WordPress-6.6%2B-21759b.svg" alt="WordPress 6.6+"></a>
   <a href="https://woocommerce.com/"><img src="https://img.shields.io/badge/WooCommerce-8.0%2B-96588a.svg" alt="WooCommerce 8.0+"></a>
   <a href="https://php.net/"><img src="https://img.shields.io/badge/PHP-7.4%2B-8892be.svg" alt="PHP 7.4+"></a>
-  <a href="https://www.gnu.org/licenses/gpl-2.0.html"><img src="https://img.shields.io/badge/Lizenz-GPL--2.0--or--later-green.svg" alt="Lizenz GPL-2.0-or-later"></a>
+  <a href="https://www.gnu.org/licenses/gpl-2.0.html"><img src="https://img.shields.io/badge/License-GPL--2.0--or--later-green.svg" alt="License GPL-2.0-or-later"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/simurech/taxofind/releases/latest">Download</a> ·
   <a href="#installation">Installation</a> ·
-  <a href="#verwendung">Verwendung</a> ·
-  <a href="https://pulacha-labs.ch/">Pulacha Labs</a>
+  <a href="#usage">Usage</a> ·
+  <a href="https://pulacha-labs.ch/en/plugins/taxofind/">Plugin page</a>
 </p>
 
 ---
 
-Statt bei vielen Kategorien endlos zu scrollen, tippst du einfach los: Das Suchfeld filtert die Checkbox-Liste in Echtzeit, hebt Treffer hervor und ist vollständig per Tastatur bedienbar.
+Instead of scrolling endlessly through lots of categories, just start typing: the search field filters the checkbox list in real time, highlights matches and is fully keyboard accessible.
+
+Plugin page with features, screenshots and FAQ: **[pulacha-labs.ch](https://pulacha-labs.ch/en/plugins/taxofind/)** (also [in German](https://pulacha-labs.ch/plugins/taxofind/)).
 
 > [!NOTE]
-> Das Plugin ist bei WordPress.org eingereicht und befindet sich im Review. Bis zur Freigabe gibt es das ZIP unter [Releases](https://github.com/simurech/taxofind/releases/latest).
+> The plugin has been submitted to WordPress.org and is under review. Until it is approved, download the ZIP from [Releases](https://github.com/simurech/taxofind/releases/latest).
 
 ## Screenshots
 
 <table>
   <tr>
-    <td width="33%"><img src=".wordpress-org/screenshot-1.png" alt="Live-Suche in der Kategorien-Metabox"></td>
-    <td width="33%"><img src=".wordpress-org/screenshot-2.png" alt="Suche in Quick Edit"></td>
-    <td width="33%"><img src=".wordpress-org/screenshot-3.png" alt="Marken-Suche und Nur ausgewählte"></td>
+    <td width="33%"><img src=".wordpress-org/screenshot-1.png" alt="Live search in the categories meta box"></td>
+    <td width="33%"><img src=".wordpress-org/screenshot-2.png" alt="Search in Quick Edit"></td>
+    <td width="33%"><img src=".wordpress-org/screenshot-3.png" alt="Brand search and Show selected only"></td>
   </tr>
   <tr>
-    <td><sub>Live-Suche über der Kategorien-Liste – Treffer hervorgehoben, Oberkategorien bleiben sichtbar</sub></td>
-    <td><sub>Dieselbe Suche in Quick Edit in der Produktliste</sub></td>
-    <td><sub>Eigenes Suchfeld für Marken, „Nur ausgewählte“ blendet alles Nicht-Angehakte aus</sub></td>
+    <td><sub>Live search above the category list – matches highlighted, parent categories stay visible</sub></td>
+    <td><sub>The same search in Quick Edit on the products list</sub></td>
+    <td><sub>A separate search field for brands; "Show selected only" hides everything that is not ticked</sub></td>
   </tr>
 </table>
 
-## Funktionen
+## Features
 
-| Funktion | Beschreibung |
+| Feature | Description |
 |---|---|
-| **Live-Suche** | Filtert die Checkbox-Liste der Kategorien-Metabox während des Tippens |
-| **Quick Edit & Bulk Edit** | Dieselbe Suche auch in der Produktliste |
-| **Marken & weitere Taxonomien** | Jede hierarchische Produkt-Taxonomie erhält ein eigenes Suchfeld mit passendem Platzhalter |
-| **„Nur ausgewählte“** | Blendet alles aus, was nicht angehakt ist, inkl. Zähler der gewählten Einträge |
-| **Trefferhervorhebung** | Der Suchbegriff wird in den Namen markiert |
-| **Umlaut- und Akzent-tolerant** | „musli“ findet „Müsli“, „creme“ findet „Crème“ |
-| **Hierarchie bleibt erhalten** | Oberkategorien bleiben sichtbar, wenn nur eine Unterkategorie passt |
-| **Tastatur-Navigation** | `↑`/`↓` durch die Treffer, `Enter` setzt das Häkchen, `Esc` leert das Feld |
-| **Barrierefrei** | Trefferzahl wird Screenreadern angesagt, Suchfeld mit Label |
-| **Schnell** | Suchindex und CSS Custom Highlight API statt DOM-Umbau – auch bei tausenden Kategorien |
-| **Leichtgewichtig** | Rein clientseitig: keine AJAX-Anfragen, keine Datenbankabfragen, keine Einstellungen |
+| **Live search** | Filters the checkbox list of the categories meta box as you type |
+| **Quick Edit & Bulk Edit** | The same search on the products list |
+| **Brands & other taxonomies** | Every hierarchical product taxonomy gets its own search field with a matching placeholder |
+| **"Show selected only"** | Hides everything that is not ticked, incl. a count of the selected items |
+| **Match highlighting** | The search term is highlighted in the names |
+| **Accent-insensitive** | "musli" finds "Müsli", "creme" finds "Crème" |
+| **Hierarchy preserved** | Parent categories stay visible when only a subcategory matches |
+| **Keyboard navigation** | `↑`/`↓` through the matches, `Enter` toggles the checkbox, `Esc` clears the field |
+| **Accessible** | The number of matches is announced to screen readers, the search field has a label |
+| **Fast** | A search index and the CSS Custom Highlight API instead of rebuilding the DOM – even with thousands of categories |
+| **Lightweight** | Purely client-side: no AJAX requests, no database queries, no settings |
 
-Neu angelegte Kategorien („+ Neue Kategorie hinzufügen“) werden automatisch erfasst. Das Plugin ist übersetzbar (Text Domain `taxofind-product-category-search`).
+Newly added categories ("+ Add new category") are picked up automatically. The plugin is translatable (text domain `taxofind-product-category-search`).
 
 > [!TIP]
-> `Enter` setzt das Häkchen, ohne das Formular abzusenden oder Quick Edit zu speichern. In Quick Edit schliesst ein zweites `Esc` den Editor wie gewohnt.
+> `Enter` toggles the checkbox without submitting the form or saving Quick Edit. In Quick Edit, a second `Esc` closes the editor as usual.
 
 > [!IMPORTANT]
-> Das Plugin erweitert die klassischen Checklisten (`.categorydiv`, Quick Edit, Bulk Edit). Der React-basierte WooCommerce-Produkt-Editor verwendet diese nicht – dort steht die Suche nicht zur Verfügung.
+> The plugin enhances the classic checklists (`.categorydiv`, Quick Edit, Bulk Edit). The React-based WooCommerce product editor doesn't use them, so the search isn't available there.
 
-## Systemanforderungen
+## Requirements
 
-| Komponente | Minimum | Getestet bis |
+| Component | Minimum | Tested up to |
 |---|---|---|
 | WordPress | 6.6 | 7.2 |
 | WooCommerce | 8.0 | 11.3.1 |
@@ -79,54 +81,54 @@ Neu angelegte Kategorien („+ Neue Kategorie hinzufügen“) werden automatisch
 
 ## Installation
 
-1. Das ZIP des aktuellen [Releases](https://github.com/simurech/taxofind/releases/latest) herunterladen.
-2. Im WordPress-Backend unter **Plugins → Installieren → Plugin hochladen** installieren.
-3. Das Plugin aktivieren – fertig, es gibt nichts einzustellen.
+1. Download the ZIP of the current [release](https://github.com/simurech/taxofind/releases/latest).
+2. In the WordPress admin, install it under **Plugins → Add New → Upload Plugin**.
+3. Activate the plugin – done, there is nothing to configure.
 
-Nach der Freigabe auf WordPress.org lässt es sich direkt über **Plugins → Installieren** finden.
+Once it is approved on WordPress.org, you will find it directly under **Plugins → Add New**.
 
-## Verwendung
+## Usage
 
-Nach der Aktivierung erscheint automatisch ein Suchfeld:
+After activation, a search field appears automatically:
 
-- im Produkt-Editor (**Produkte → Neu / Bearbeiten**) über der Kategorien- und der Marken-Liste,
-- in der Produktliste beim **Quick Edit** und beim **Bulk Edit**.
+- in the product editor (**Products → Add New / Edit**) above the category and brand lists,
+- on the products list in **Quick Edit** and **Bulk Edit**.
 
-Die Suche ignoriert Gross-/Kleinschreibung sowie Umlaute und Akzente. **„Show selected only“** lässt sich mit der Suche kombinieren. Mit `Esc` oder durch Leeren des Felds kehrt die Liste in den Ausgangszustand zurück.
+The search ignores upper/lower case as well as umlauts and accents. **"Show selected only"** can be combined with the search. Press `Esc` or clear the field to return the list to its original state.
 
-## Für Entwickler
+## For developers
 
 <details>
-<summary><strong>Aufbau des Plugins</strong></summary>
+<summary><strong>Plugin structure</strong></summary>
 
 ```
 taxofind-product-category-search/
-├── taxofind-product-category-search.php       # Plugin-Header, Konstanten, WooCommerce-Kompatibilität
+├── taxofind-product-category-search.php       # Plugin header, constants, WooCommerce compatibility
 ├── includes/
-│   └── class-wacs-category-search.php          # Lädt Assets im Produkt-Editor und in der Produktliste
+│   └── class-wacs-category-search.php          # Loads assets in the product editor and the products list
 ├── assets/
-│   └── admin-category-search.js                # Such-Logik (Index, Filter, Tastatur, Quick/Bulk Edit)
-├── readme.txt                                  # wordpress.org-Plugin-Beschreibung
-└── .wordpress-org/                             # Icon, Banner, Screenshots fürs WP.org-Verzeichnis (nicht im ZIP)
+│   └── admin-category-search.js                # Search logic (index, filter, keyboard, Quick/Bulk Edit)
+├── readme.txt                                  # WordPress.org plugin description
+└── .wordpress-org/                             # Icon, banner, screenshots for the WP.org directory (not in the ZIP)
 ```
 
 </details>
 
 <details>
-<summary><strong>Release erstellen</strong></summary>
+<summary><strong>Creating a release</strong></summary>
 
-Folgende Stellen synchron erhöhen und auf `main` pushen:
+Bump these in sync and push to `main`:
 
-- `Version` im Plugin-Header und die Konstante `WACS_VERSION`
-- `Stable tag` und Changelog in `readme.txt`
-- Versions-Badge in dieser `README.md`
+- `Version` in the plugin header and the `WACS_VERSION` constant
+- `Stable tag` and changelog in `readme.txt`
+- The version badge in this `README.md`
 
-Der Workflow **Auto Release** erstellt daraufhin Tag, GitHub-Release (Notizen aus dem Changelog) und ein sauberes Distributions-ZIP.
+The **Auto Release** workflow then creates the tag, the GitHub release (notes taken from the changelog) and a clean distribution ZIP.
 
 </details>
 
-## Lizenz
+## License
 
-GPL-2.0-or-later – siehe [gnu.org/licenses/gpl-2.0.html](https://www.gnu.org/licenses/gpl-2.0.html).
+GPL-2.0-or-later – see [gnu.org/licenses/gpl-2.0.html](https://www.gnu.org/licenses/gpl-2.0.html).
 
-Entwickelt von [Pulacha Labs](https://pulacha-labs.ch/) · [@simurech](https://github.com/simurech)
+Developed by [Pulacha Labs](https://pulacha-labs.ch/en/) · [@simurech](https://github.com/simurech)
