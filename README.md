@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://wordpress.org/plugins/taxofind-product-category-search/"><img src="https://img.shields.io/badge/WordPress.org-2.2.0-21759b.svg?logo=wordpress" alt="WordPress.org plugin"></a>
   <a href="https://github.com/simurech/taxofind/releases"><img src="https://img.shields.io/badge/stable-2.2.0-blue.svg" alt="Stable Tag"></a>
   <a href="https://wordpress.org/"><img src="https://img.shields.io/badge/WordPress-6.6%2B-21759b.svg" alt="WordPress 6.6+"></a>
   <a href="https://woocommerce.com/"><img src="https://img.shields.io/badge/WooCommerce-8.0%2B-96588a.svg" alt="WooCommerce 8.0+"></a>
@@ -17,6 +18,7 @@
 </p>
 
 <p align="center">
+  <a href="https://wordpress.org/plugins/taxofind-product-category-search/">WordPress.org</a> ·
   <a href="https://github.com/simurech/taxofind/releases/latest">Download</a> ·
   <a href="#installation">Installation</a> ·
   <a href="#usage">Usage</a> ·
@@ -30,7 +32,7 @@ Instead of scrolling endlessly through lots of categories, just start typing: th
 Plugin page with features, screenshots and FAQ: **[pulacha-labs.ch](https://pulacha-labs.ch/en/plugins/taxofind/)** (also [in German](https://pulacha-labs.ch/plugins/taxofind/)).
 
 > [!NOTE]
-> The plugin has been submitted to WordPress.org and is under review. Until it is approved, download the ZIP from [Releases](https://github.com/simurech/taxofind/releases/latest).
+> TaxoFind is available in the official plugin directory: **[wordpress.org/plugins/taxofind-product-category-search](https://wordpress.org/plugins/taxofind-product-category-search/)**. Questions and bug reports are welcome in the [support forum](https://wordpress.org/support/plugin/taxofind-product-category-search/) or as a [GitHub issue](https://github.com/simurech/taxofind/issues).
 
 ## Screenshots
 
@@ -81,11 +83,13 @@ Newly added categories ("+ Add new category") are picked up automatically. The p
 
 ## Installation
 
-1. Download the ZIP of the current [release](https://github.com/simurech/taxofind/releases/latest).
-2. In the WordPress admin, install it under **Plugins → Add New → Upload Plugin**.
-3. Activate the plugin – done, there is nothing to configure.
+1. In the WordPress admin, go to **Plugins → Add New** and search for **TaxoFind**.
+2. Click **Install Now**, then **Activate** – done, there is nothing to configure.
 
-Once it is approved on WordPress.org, you will find it directly under **Plugins → Add New**.
+Alternatively, download the ZIP from [WordPress.org](https://wordpress.org/plugins/taxofind-product-category-search/) or from the current [GitHub release](https://github.com/simurech/taxofind/releases/latest) and upload it under **Plugins → Add New → Upload Plugin**.
+
+> [!NOTE]
+> The search in the plugin directory can take up to 72 hours after the first release to list a new plugin. The direct link above works right away.
 
 ## Usage
 
