@@ -6,7 +6,7 @@ Tested up to: 7.2
 Requires PHP: 7.4
 WC requires at least: 8.0
 WC tested up to: 11.3.1
-Stable tag: 2.2.0
+Stable tag: 2.2.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -34,7 +34,7 @@ Scrolling through a hundred product categories to find the right checkbox gets o
 
 Requires WooCommerce to be active.
 
-**Note:** the plugin enhances the classic checklists (`.categorydiv`, Quick Edit and Bulk Edit). The React-based WooCommerce product editor does not use these checklists, so the search is not available there.
+**Note:** TaxoFind works with WooCommerce's default product editor, including Quick Edit and Bulk Edit on the products list. The optional, experimental React-based product editor, which has to be switched on separately, uses a different interface without these checklists, so the search is not available there.
 
 == Installation ==
 
@@ -56,7 +56,7 @@ Yes. Every hierarchical taxonomy attached to products — WooCommerce brands, pr
 
 = Does this work with the new WooCommerce product editor? =
 
-No. The plugin enhances the classic checklists used by the classic product editor and the products list. The React-based product editor does not use them.
+No. TaxoFind works with WooCommerce's default product editor and the products list (Quick Edit and Bulk Edit). The optional, experimental React-based product editor has to be switched on separately and does not use these checklists, so the search is not available there.
 
 = Does this add any database queries or AJAX requests? =
 
@@ -81,6 +81,10 @@ No, this plugin is free and does one thing well. There are no paid upgrades or p
 3. Brands get their own search field; "Show selected only" hides everything that is not ticked.
 
 == Changelog ==
+
+= 2.2.1 =
+* Changed: clarified in the description that TaxoFind works with WooCommerce's default product editor; only the optional, experimental React-based product editor is not supported.
+* Changed: plugin and author links now point to the English pages on pulacha-labs.ch.
 
 = 2.2.0 =
 * Changed: renamed the plugin to "TaxoFind – Product Category & Taxonomy Search for WooCommerce" (new slug and text domain: taxofind-product-category-search)

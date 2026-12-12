@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://wordpress.org/plugins/taxofind-product-category-search/"><img src="https://img.shields.io/badge/WordPress.org-2.2.0-21759b.svg?logo=wordpress" alt="WordPress.org plugin"></a>
-  <a href="https://github.com/simurech/taxofind/releases"><img src="https://img.shields.io/badge/stable-2.2.0-blue.svg" alt="Stable Tag"></a>
+  <a href="https://wordpress.org/plugins/taxofind-product-category-search/"><img src="https://img.shields.io/badge/WordPress.org-2.2.1-21759b.svg?logo=wordpress" alt="WordPress.org plugin"></a>
+  <a href="https://github.com/simurech/taxofind/releases"><img src="https://img.shields.io/badge/stable-2.2.1-blue.svg" alt="Stable Tag"></a>
   <a href="https://wordpress.org/"><img src="https://img.shields.io/badge/WordPress-6.6%2B-21759b.svg" alt="WordPress 6.6+"></a>
   <a href="https://woocommerce.com/"><img src="https://img.shields.io/badge/WooCommerce-8.0%2B-96588a.svg" alt="WooCommerce 8.0+"></a>
   <a href="https://php.net/"><img src="https://img.shields.io/badge/PHP-7.4%2B-8892be.svg" alt="PHP 7.4+"></a>
@@ -71,7 +71,7 @@ Newly added categories ("+ Add new category") are picked up automatically. The p
 > `Enter` toggles the checkbox without submitting the form or saving Quick Edit. In Quick Edit, a second `Esc` closes the editor as usual.
 
 > [!IMPORTANT]
-> The plugin enhances the classic checklists (`.categorydiv`, Quick Edit, Bulk Edit). The React-based WooCommerce product editor doesn't use them, so the search isn't available there.
+> TaxoFind works with WooCommerce's default product editor, including Quick Edit and Bulk Edit. The optional, experimental React-based product editor (switched on separately) uses a different interface without these checklists, so the search isn't available there.
 
 ## Requirements
 
